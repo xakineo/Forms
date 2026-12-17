@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <!-- head — часть документа, в которой находятся настройки страницы -->
+    <meta charset="UTF-8" />
+
+    <!-- title — название страницы во вкладке браузера -->
+    <title>Форма</title>
+
+    <!-- link — подключает CSS-файл -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <!-- body — всё содержимое сайта -->
+  <body>
+    <!-- form — создаёт форму -->
+    <form>
+      <!-- h1 — главный заголовок -->
+      <h1>Форма регистрации</h1>
+
+      <!-- label — подпись к полю ввода -->
+      <label>Имя пользователя:</label>
+
+      <!-- input — создаёт поле ввода -->
+      <!-- type="text" — обычный текст -->
+      <!-- placeholder — подсказка внутри поля -->
+      <input type="text" placeholder="Введите имя" />
+      <br /><br />
+
+      <label>Пароль:</label>
+
+      <!-- type="password" — скрывает символы пароля -->
+      <input type="password" placeholder="Введите пароль" />
+      <br /><br />
+
+      <label>Email:</label>
+
+      <!-- type="email" — поле для электронной почты -->
+      <input type="email" placeholder="name@example.com" />
+      <br /><br />
+
+      <label>Номер телефона:</label>
+
+      <!-- type="tel" — поле для номера телефона -->
+      <input type="tel" placeholder="+998 00 000-00-00" />
+      <br /><br />
+
+      <label>Пол:</label>
+
+      <!-- radio — круглые переключатели -->
+      <!-- Позволяют выбрать только один вариант из группы -->
+      <!-- name — объединяет переключатели в одну группу -->
+      <!-- value — значение выбранного варианта -->
+
+      <label>
+        <input type="radio" name="gender" value="male" />
+        Мужской
+      </label>
+
+      <label>
+        <input type="radio" name="gender" value="female" />
+        Женский
+      </label>
+
+      <label>
+        <input type="radio" name="gender" value="gay" />
+        Гей
+      </label>
+
+      <label>
+        <input type="radio" name="gender" value="lesbian" />
+        Лесбиянка
+      </label>
+      <br /><br />
+
+      <label>Возраст:</label>
+
+      <!-- number — ввод чисел -->
+      <!-- min — минимальное значение -->
+      <!-- max — максимальное значение -->
+      <input type="number" min="1" max="120" />
+      <br /><br />
+
+      <label>Дата:</label>
+
+      <!-- date — выбор даты -->
+      <input type="date" />
+      <br /><br />
+
+      <label>Дата и время:</label>
+
+      <!-- datetime-local — выбор даты и времени -->
+      <input type="datetime-local" />
+      <br /><br />
+
+      <label>Цвет:</label>
+
+      <!-- color — выбор цвета -->
+      <input type="color" />
+      <br /><br />
+
+      <label>Уровень:</label>
+
+      <!-- range — ползунок -->
+      <!-- min — минимальное значение -->
+      <!-- max — максимальное значение -->
+      <input type="range" min="0" max="100" />
+      <br /><br />
+
+      <label>Файл:</label>
+
+      <!-- file — загрузка файла с компьютера -->
+      <input type="file" />
+      <br /><br />
+
+      <!-- checkbox — квадратная галочка -->
+      <!-- Позволяет выбирать несколько вариантов одновременно -->
+      <label>
+        <input type="checkbox" />
+        Согласен с условиями
+      </label>
+      <br /><br />
+
+      <!-- Примеры checkbox -->
+      <h2>checkbox</h2>
+
+      <label>
+        <input type="checkbox" />
+        Я лучший
+      </label>
+      <br /><br />
+
+      <label>
+        <input type="checkbox" name="offers" />
+        Я тупой
+      </label>
+      <br /><br />
+
+      <label>
+        <input type="checkbox" name="updates" />
+        Я крутой
+      </label>
+      <br /><br />
+
+      <!-- button — создаёт кнопку -->
+      <!-- submit — отправляет форму -->
+      <button type="submit">Отправить</button>
+    </form>
+  </body>
+</html>
